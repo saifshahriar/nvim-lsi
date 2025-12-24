@@ -151,4 +151,4 @@ fixes, feel free to:
 
 ## License
 
-MIT License © [Saif Shahriar]
+MIT License © Saif Shahriar <sh.saif at proton dot me>
