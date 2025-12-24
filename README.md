@@ -25,28 +25,26 @@ automatically inserted into your templates under a predefined marker.
 ### Using lazy.nvim
 
 ```lua
-require("lazy").setup({
-    {
-        "saifshahriar/nvim-lsi", -- GitHub repo
-        ft = { "cpp" },          -- load for specific filetype or
-        -- lazy = false,         -- always load on startup
-        config = function()
-            require("live-snippets-inserter").setup({
-                snippet_dir = "~/code-library/", -- your snippets folder
-                markers = {
-                    cpp    = "// INSERT_LSI_SNIPPETS_HERE",
-                    c      = "// INSERT_LSI_SNIPPETS_HERE",
-                    py     = "# INSERT_LSI_SNIPPETS_HERE",
-                    lua    = "-- INSERT_LSI_SNIPPETS_HERE",
-                    java   = "// INSERT_LSI_SNIPPETS_HERE",
-                    rust   = "// INSERT_LSI_SNIPPETS_HERE",
-                    kotlin = "// INSERT_LSI_SNIPPETS_HERE",
-                    go     = "// INSERT_LSI_SNIPPETS_HERE",
-                },
-            })
-        end,
-    },
-})
+{
+    "saifshahriar/nvim-lsi", -- GitHub repo
+    ft = { "cpp" },          -- load for specific filetype or
+    -- lazy = false,         -- always load on startup
+    config = function()
+        require("live-snippets-inserter").setup({
+            snippet_dir = "~/code-library/", -- your snippets folder
+            markers = {
+                cpp    = "// INSERT_LSI_SNIPPETS_HERE",
+                c      = "// INSERT_LSI_SNIPPETS_HERE",
+                py     = "# INSERT_LSI_SNIPPETS_HERE",
+                lua    = "-- INSERT_LSI_SNIPPETS_HERE",
+                java   = "// INSERT_LSI_SNIPPETS_HERE",
+                rust   = "// INSERT_LSI_SNIPPETS_HERE",
+                kotlin = "// INSERT_LSI_SNIPPETS_HERE",
+                go     = "// INSERT_LSI_SNIPPETS_HERE",
+            },
+        })
+    end,
+},
 ```
 
 ---
